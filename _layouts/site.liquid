@@ -64,9 +64,18 @@
     <footer class="site-foot">
       <div class="wrap">
         <span>{{ site.address }}</span>
-        <nav aria-label="Profiles">
-          <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a>
-          <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
+        {%- assign s = site.data.socials %}
+        <nav aria-label="Contact and profiles">
+          <a href="mailto:{{ site.email | encode_email }}" title="Email" aria-label="Email">{% include icon.liquid name='mail' %}</a>
+          <a href="https://scholar.google.com/citations?user={{ s.scholar_userid }}" title="Google Scholar" aria-label="Google Scholar">
+            {%- include icon.liquid name='scholar' -%}
+          </a>
+          <a href="https://orcid.org/{{ s.orcid_id }}" title="ORCID" aria-label="ORCID">{% include icon.liquid name='orcid' %}</a>
+          <a href="https://github.com/{{ s.github_username }}" title="GitHub" aria-label="GitHub">{% include icon.liquid name='github' %}</a>
+          <a href="https://www.linkedin.com/in/{{ s.linkedin_username }}" title="LinkedIn" aria-label="LinkedIn">
+            {%- include icon.liquid name='linkedin' -%}
+          </a>
+          <a href="https://x.com/{{ s.x_username }}" title="X" aria-label="X">{% include icon.liquid name='x' %}</a>
         </nav>
       </div>
     </footer>
