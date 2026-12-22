@@ -1,0 +1,49 @@
+---
+layout: site
+---
+<div class="wrap page-head">
+  <h1>{{ page.title }}</h1>
+  <p class="lede">{{ content | strip_html | strip }}</p>
+  {% include profile_links.liquid %}
+</div>
+<div class="wrap end">
+  {%- for section in site.data.vita %}
+    <section class="group">
+      <h2>{{ section.title }}</h2>
+      <div class="group-items entries">
+        {%- if section.publications %}
+          <p>
+            Papers in Science, Nature, Nature Communications, Nature Geoscience, Science Advances and other journals, with patents, are on the
+            <a href="{{ '/publications/' | relative_url }}">research and publications page</a>.
+          </p>
+        {%- endif %}
+        {%- for item in section.entries %}
+          <div class="entry">
+            <span>{{ item.when }}</span>
+            {%- if item.list %}
+              <ul>
+                {% for line in item.list %}
+                  <li>{{ line }}</li>
+                {% endfor %}
+              </ul>
+            {%- else %}
+              <p>
+                <strong>
+                  {%- if item.url -%}
+                    <a href="{{ item.url }}">{{ item.what }}</a>
+                  {%- else -%}
+                    {{- item.what -}}
+                  {%- endif -%}
+                </strong>
+                {%- if item.where -%}
+                  <br>
+                  <span class="org">{{ item.where }}</span>
+                {%- endif %}
+              </p>
+            {%- endif %}
+          </div>
+        {%- endfor %}
+      </div>
+    </section>
+  {%- endfor %}
+</div>

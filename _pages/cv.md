@@ -1,11 +1,10 @@
 ---
-layout: cv
+layout: vita
 permalink: /cv/
-title: CV
+title: Curriculum vitae
+description: Curriculum vitae of Jiaxuan Li, Assistant Professor at the University of Houston.
 nav: true
 nav_order: 5
-cv_pdf: # example_pdf.pdf
-description:
-toc:
-  sidebar: left
 ---
+
+Seismologist working on fiber-optic sensing of earthquakes, volcanoes and glaciers.

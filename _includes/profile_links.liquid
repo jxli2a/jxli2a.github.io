@@ -1,0 +1,20 @@
+{%- assign s = site.data.socials -%}
+<div class="chips">
+  {%- unless include.only %}
+    <a class="chip" href="mailto:{{ site.email | encode_email }}">
+      {%- include icon.liquid name='mail' -%}
+      {{- site.email -}}
+    </a>
+  {%- endunless %}
+  <a class="chip" href="https://scholar.google.com/citations?hl=en&user={{ s.scholar_userid }}&view_op=list_works&sortby=pubdate">
+    {%- include icon.liquid name='scholar' %}Google Scholar</a
+  >
+  <a class="chip" href="https://orcid.org/{{ s.orcid_id }}">{% include icon.liquid name='orcid' %}ORCID</a>
+  {%- unless include.only %}
+    <a class="chip" href="https://github.com/{{ s.github_username }}">{% include icon.liquid name='github' %}GitHub</a>
+    <a class="chip" href="https://www.linkedin.com/in/{{ s.linkedin_username }}">{% include icon.liquid name='linkedin' %}LinkedIn</a>
+    {%- unless page.url == '/cv/' %}
+      <a class="chip" href="{{ '/cv/' | relative_url }}">{% include icon.liquid name='document' %}CV</a>
+    {%- endunless %}
+  {%- endunless %}
+</div>

@@ -1,0 +1,78 @@
+---
+---
+{%- comment -%} One publication. Used through `--template paper` on the publications page; the text comes from _bibliography/papers.bib. {%- endcomment -%}
+{%- if entry.doi -%}
+  {%- assign link = entry.doi | prepend: 'https://doi.org/' -%}
+{%- elsif entry.url -%}
+  {%- assign link = entry.url -%}
+{%- else -%}
+  {%- assign link = '' -%}
+{%- endif -%}
+{%- assign count = entry.author_array | size -%}
+{%- assign has_links = false -%}
+{%- if entry.pdf or entry.code or site.data.paper_links[entry.key] -%}{%- assign has_links = true -%}{%- endif -%}
+<article id="{{ entry.key }}" class="paper{% if entry.selected == 'true' %} big{% endif %}{% unless entry.figure %} plain{% endunless %}">
+  <div>
+    <h3>
+      {% if link != '' -%}
+        <a href="{{ link }}">{{ entry.title }}</a>
+      {%- else -%}
+        {{- entry.title -}}
+      {%- endif %}
+    </h3>
+    {%- if entry.summary %}
+      <p class="summary">{{ entry.summary }}</p>
+    {%- endif %}
+    <p class="meta">
+      {%- for author in entry.author_array -%}
+        {%- assign last = author.last | downcase -%}
+        {%- assign mine = false -%}
+        {%- if last == 'li' and author.first contains 'Jiaxuan' -%}{%- assign mine = true -%}{%- endif -%}
+        {%- if count > 16 and forloop.index > 3 and mine == false -%}{%- continue -%}{%- endif -%}
+        {%- if count > 16 and forloop.index > 3 %}, …{% endif -%}
+        {%- unless forloop.first %}, {% endunless -%}
+        {%- if mine -%}
+          <strong>Li, J.</strong>
+        {%- else -%}
+          {%- if author.prefix %}{{ author.prefix }} {% endif -%}
+          {{ author.last }},
+          {%- assign names = author.first | split: ' ' -%}
+          {%- for n in names %}
+            {{ n | slice: 0 }}.
+          {%- endfor -%}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- if count > 16 %} et al.{% endif -%}
+    </p>
+    <p class="meta">
+      {%- if entry.venue -%}
+        <em>{{ entry.venue }}</em>
+      {%- else -%}
+        <em>{{ entry.journal }}</em>
+        {%- if entry.volume %}, {{ entry.volume }}{% endif -%}
+        {%- if entry.pages %}, {{ entry.pages }}{% endif %}
+      {%- endif -%}
+      , {{ entry.year -}}
+    </p>
+    {%- if has_links %}
+      <p class="links">
+        {%- if entry.pdf -%}
+          <a href="{{ entry.pdf }}">PDF</a>
+        {%- endif %}
+        {%- if entry.code -%}
+          <a href="{{ entry.code }}">Code</a>
+        {%- endif %}
+        {%- for item in site.data.paper_links[entry.key] -%}
+          <a href="{{ item.url }}">{{ item.name | escape }}</a>
+        {%- endfor -%}
+      </p>
+    {%- endif %}
+  </div>
+  {%- if entry.figure %}
+    <img
+      src="{{ entry.figure | prepend: '/assets/img/research/' | relative_url }}"
+      alt="Figure from the paper: {{ entry.title | strip_html | escape }}"
+      loading="lazy"
+    >
+  {%- endif %}
+</article>

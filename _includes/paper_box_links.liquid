@@ -1,0 +1,12 @@
+{%- comment -%} Links in a research box on the home page: the paper, its PDF, then its entries in _data/paper_links.yml. {%- endcomment -%}
+<p class="links">
+  <a href="{{ include.paper.url }}">Paper</a>
+  {%- if include.paper.pdf %}
+    <a href="{{ include.paper.pdf }}">PDF</a>
+  {%- endif %}
+  {%- for link in site.data.paper_links[include.paper.key] %}
+    {%- unless link.home == false %}
+      <a href="{{ link.url }}">{{ link.name | escape }}</a>
+    {%- endunless %}
+  {%- endfor %}
+</p>

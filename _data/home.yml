@@ -1,0 +1,85 @@
+# Content of the home page. News comes from _news/, links under each paper from paper_links.yml.
+experience:
+  - { years: 2025 to now, role: Assistant Professor, org: University of Houston }
+  - { years: 2020 to 2024, role: Postdoctoral Scholar, org: "Seismological Laboratory, Caltech" }
+  - { years: 2019 to 2020, role: Graduate Research Assistant, org: Los Alamos National Laboratory }
+  - { years: 2015 to 2020, role: Ph.D. in Geophysics, org: University of Houston }
+  - { years: 2011 to 2015, role: B.S. in Geophysics, org: Peking University }
+
+lead:
+  key: li_minute-scale_2025
+  title: Watching magma rise beneath Iceland, minute by minute
+  venue: Science, 2025
+  url: https://www.science.org/doi/10.1126/science.adu0225
+  pdf: https://drive.google.com/file/d/13EzxaTkWujdG69sE1fHf45jeTR2-2ZgE/view?usp=sharing
+  text: One telecom cable tracked nine intrusions. Flow into the dike peaked 15 to 22 minutes before the eruptions.
+  note: "Movie: 14 January 2024, drawn true to scale."
+
+highlights:
+  - key: li_break_2023
+    title: Breaking earthquake asperities
+    venue: Nature, 2023
+    url: https://www.nature.com/articles/s41586-023-06227-w
+    pdf: https://drive.google.com/file/d/1VOBAjvtcvB3JLFWRUEMi4PrGGVCi7TYs/view
+    text: A 100 km fiber resolves four bursts inside a magnitude 6.0 earthquake.
+    image: asperities.webp
+    alt: Two snapshots of simulated slip rate as the rupture breaks strong spots on the fault
+  - key: li_earthquake_2023
+    title: Focal mechanisms from fiber
+    venue: Nature Communications, 2023
+    url: https://www.nature.com/articles/s41467-023-39639-3
+    pdf: https://drive.google.com/file/d/1VRbKVFqd8L_T6ZPUh_1jNbv5fotvzg5d/view
+    text: "Same earthquake: seismometers alone allow many solutions, adding fiber leaves one."
+    image: focal-mechanisms.webp
+    alt: "Two focal spheres for the same earthquake: many possible solutions with stations only, one clear solution with fiber added"
+    labels: [Stations only, Stations + DAS]
+  - key: li_deep_2018
+    title: Deep earthquakes in slabs
+    venue: Nature Geoscience, 2018
+    url: https://www.nature.com/articles/s41561-018-0188-3
+    pdf: https://drive.google.com/file/d/1VXv8jI9ipqsbS4oUGvHYtPmmJC5Ew8Ml/view?usp=sharing
+    text: Strongly layered rock explains why deep earthquakes radiate strangely.
+    image: deep-earthquakes.webp
+    alt: "Diagram of a sinking slab: earthquakes, marked by stars, sit in rock with a layered fabric parallel to the slab"
+
+more:
+  - key: biondi_upper-crust_2023
+    title: A lid over the Long Valley magma chamber
+    venue: Science Advances, 2023
+    url: https://www.science.org/doi/full/10.1126/sciadv.adi9878
+    pdf: https://escholarship.org/content/qt6wm428qf/qt6wm428qf.pdf
+    image: long-valley.webp
+    alt: Cross-section of the Long Valley magma chamber
+  - key: zhu_seismic_2023
+    title: PhaseNet-DAS picks P and S waves on fiber
+    venue: Nature Communications, 2023
+    url: https://www.nature.com/articles/s41467-023-43355-3
+    pdf: https://www.nature.com/articles/s41467-023-43355-3.pdf
+    image: phasenet-das.webp
+    alt: Scattered PhaseNet picks above clean PhaseNet-DAS picks
+  - key: bird_constraining_2025
+    title: Wave speeds shift as magma moves
+    venue: AGU Advances, 2025
+    url: https://doi.org/10.1029/2024AV001516
+    pdf: https://drive.google.com/file/d/1aLJtDa8wWs_J3MxPu7BdD3X7hqk2R1P6/view?usp=sharing
+    image: reykjanes-velocity.webp
+    alt: Map of the Reykjanes Peninsula with fiber and lava flows
+  - key: xiao_detection_2024
+    title: Tsunami waves on a seafloor cable
+    venue: GRL, 2024
+    url: https://doi.org/10.1029/2023GL106767
+    pdf: https://gfzpublic.gfz.de/pubman/item/item_5025503_3/component/file_5025540/5025503.pdf
+    image: tsunami-cable.webp
+    alt: Subsea cable off Oregon
+
+software:
+  - { name: dasio, url: "https://jxli2a.github.io/dasio/", text: Reads and processes DAS data }
+  - { name: xcap3d, url: "https://jxli2a.github.io/xcap3d/", text: Moment tensors from 3-D simulations }
+  - { name: DAS Array Atlas, url: "https://atlas.dasmonitor.org", text: Fiber deployments worldwide }
+
+teaching:
+  - { term: Fall 2026, course: Geophysical Signals and Analysis (GEOL 4381) }
+  - { term: Spring 2026, course: Principles of Geophysics (GEOL 3320) }
+  - { term: Spring 2021, course: "Advanced Seismology, guest lecturer, Caltech" }
+  - { term: 2016 to 2017, course: Geophysical Signals and Analysis Lab }
+  - { term: 2015 to 2017, course: "Physical Geology and Global Seismology, teaching assistant" }

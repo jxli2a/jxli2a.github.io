@@ -1,0 +1,120 @@
+# The CV page (/cv/).
+- title: Appointments
+  entries:
+    - { when: 2025 to now, what: Assistant Professor, where: "Department of Earth and Atmospheric Sciences, University of Houston" }
+    - { when: 2020 to 2024, what: Postdoctoral Scholar in Geophysics, where: "Seismological Laboratory, California Institute of Technology" }
+    - { when: 2019 to 2020, what: Graduate Research Assistant, where: Los Alamos National Laboratory }
+    - { when: Summer 2019, what: Research Intern, where: Aramco Houston Research Center }
+    - { when: Summer 2017, what: Research Intern, where: ConocoPhillips }
+    - { when: Summer 2014, what: Research Intern, where: The University of Tokyo }
+- title: Education
+  entries:
+    - { when: 2015 to 2020, what: Ph.D. in Geophysics, where: University of Houston }
+    - { when: 2011 to 2015, what: B.S. in Geophysics, where: Peking University }
+- title: Honors
+  entries:
+    - {
+        when: "2025",
+        what: Keiiti Aki Early Career Award,
+        where: AGU Seismology Section,
+        url: "https://www.uh.edu/nsm/news-events/stories/2025/0925-career-award.php",
+      }
+    - { when: "2020", what: Best Dissertation Award, where: "College of Natural Sciences and Mathematics, University of Houston" }
+    - { when: "2019", what: Graduate Student Excellence Award, where: "Earth and Atmospheric Sciences, University of Houston" }
+    - { when: "2019", what: SEG/DGS Scholarship }
+    - { when: "2018", what: Outstanding Academic Achievement Scholarship, where: "Earth and Atmospheric Sciences, University of Houston" }
+    - { when: "2016, 2018, 2019", what: Best Poster Presentation, where: Dobrin Lecture }
+    - { when: "2016", what: Best Oral Presentation, where: "Earth and Atmospheric Sciences Research Day, University of Houston" }
+    - { when: "2015", what: Merit Student Award, where: Peking University }
+    - { when: "2014", what: GSS-UTRIP Scholarship, where: The University of Tokyo }
+    - { when: "2012", what: Liu Guangding Geophysics Scholarship }
+- title: Funding
+  entries:
+    - {
+        when: 2026 to 2029,
+        what: "Characterizing Magmatic System Dynamics and Structure with Fiber-Optic Sensing",
+        where: "NSF EAR-2534355, lead PI",
+        url: "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534355",
+      }
+    - {
+        when: 2026 to 2028,
+        what: "Early-Career Research Fellowship, Energy Track",
+        where: "Gulf Research Program, National Academies of Sciences, Engineering, and Medicine",
+        url: "https://www.nationalacademies.org/news/grp-welcomes-seven-new-early-career-research-fellows-in-energy-track",
+      }
+    - { when: 2026 to 2027, what: Small equipment grant, where: "Division of Research, University of Houston, PI" }
+- title: Publications
+  publications: true
+- title: Invited talks
+  entries:
+    - when: "2027"
+      list: ["British Geophysical Association, New Advances in Geophysics: Geophysics in Iceland and the North Atlantic"]
+    - when: "2026"
+      list:
+        [
+          Slow-to-Fast Earthquake Workshop,
+          "Rice University, EEPS Seminar",
+          Istituto Nazionale di Geofisica e Vulcanologia (INGV) Seminar,
+          JpGU-AGU Meeting,
+          Indiana University Bloomington Seminar,
+          Southern Methodist University Seminar,
+        ]
+    - when: "2025"
+      list:
+        [
+          "SCEC Annual Meeting, plenary talk",
+          27th Robert E. Sheriff Lecture,
+          CONVERSE-ER Seminar,
+          UTIG Seminar,
+          "University of Houston, Geosensing Seminar",
+          "University of Washington, MGG Seminar",
+          EGU General Assembly,
+          "OFC50, Network-Scale Fiber Sensing",
+          Optica Incubator on Next-Generation Fiber Sensing,
+        ]
+    - when: "2024"
+      list:
+        [
+          AGU Fall Meeting,
+          Caltech Seismolab Seminar,
+          "USC, Lithosphere Dynamics Seminar",
+          SSA Photonic Seismology Workshop,
+          ARMA Meeting,
+          "UC Berkeley, EPS Seminar",
+        ]
+    - when: "2023"
+      list: [IGARSS Meeting]
+- title: Teaching
+  entries:
+    - { when: Fall 2026, what: Geophysical Signals and Analysis (GEOL 4381), where: "Lecturer, University of Houston" }
+    - { when: Spring 2026, what: Principles of Geophysics (GEOL 3320), where: "Lecturer, University of Houston" }
+    - { when: Spring 2021, what: Advanced Seismology, where: "Guest lecturer, Caltech" }
+    - { when: 2016 to 2017, what: Geophysical Signals and Analysis Lab, where: "Lecturer, University of Houston" }
+    - { when: 2015 to 2017, what: "Physical Geology, Global Seismology", where: "Teaching assistant, University of Houston" }
+- title: Service
+  entries:
+    - {
+        when: 2026 to 2027,
+        what: Guest editor,
+        where: "Seismological Research Letters, focus section on new applications for advanced optical seismic sensing",
+      }
+    - { when: 2026 to now, what: PI Instrumentation Advisory Committee, where: NSF National Geophysical Facility }
+    - { when: "2026", what: Panelist, where: NSF Earth Sciences }
+    - {
+        when: 2024 to 2026,
+        what: Session convener,
+        where: "AGU Fall Meeting, SSA Annual Meeting, SSA photonic and optical seismology workshops, ARMA, NGF Community Science Conference",
+      }
+    - { when: "2026", what: "Lecturer, DAS for Seismology workshops", where: "SSA Annual Meeting (organizer) and INGV, Rome" }
+    - when: Reviewer
+      list:
+        [
+          "Science, Science Bulletin, Scientific Reports, GRL, JGR Solid Earth, GJI, BSSA, SRL, Seismica, Geophysics, Geothermics, IEEE TGRS and others",
+          "Proposals for the National Science Foundation and the U.S. Army Research Office",
+        ]
+- title: Fieldwork
+  entries:
+    - { when: "2026", what: Broadband station service, where: "Aeolian Islands, Italy" }
+    - { when: "2024", what: Fiber-optic cable and active seismic survey, where: "Langjökull glacier, Iceland" }
+    - { when: 2021 to 2023, what: DAS deployments and tap tests, where: "Mammoth, Olancha, Ridgecrest, Morro Bay and Alameda, California" }
+    - { when: "2014", what: Broadband seismometer deployment, where: "Gansu, China" }
