@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: prose
 permalink: /software/
 title: Software
 nav: true

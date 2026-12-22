@@ -1,0 +1,184 @@
+---
+layout: site
+---
+{%- assign h = site.data.home -%}
+{%- assign figures = '/assets/img/research/' -%}
+<section class="wrap hero">
+  <div class="hero-text">
+    <h1>
+      {{ site.first_name }}
+      {{ site.last_name }}
+    </h1>
+    {{ content }}
+    {% include profile_links.liquid %}
+  </div>
+  <img
+    class="portrait"
+    src="{{ page.portrait | prepend: '/assets/img/' | relative_url }}"
+    alt="{{ site.first_name }} {{ site.last_name }}"
+    width="544"
+    height="544"
+  >
+</section>
+
+<div class="wrap pair intro">
+  <section>
+    <h2>Experience</h2>
+    <div class="rows">
+      {%- for item in h.experience %}
+        <div class="row">
+          <span>{{ item.years }}</span>
+          <p>
+            <span class="role">{{ item.role }}</span><span class="org">{{ item.org }}</span>
+          </p>
+        </div>
+      {%- endfor %}
+    </div>
+  </section>
+  <section>
+    <h2>News</h2>
+    {%- assign news = site.news | sort: 'date' | reverse %}
+    <div class="rows">
+      {%- for item in news limit: page.news_shown %}
+        <div class="row">
+          <span>{{ item.date | date: '%b %Y' }}</span>{{ item.content }}
+        </div>
+      {%- endfor %}
+      {%- if news.size > page.news_shown %}
+        <details>
+          <summary>Earlier news</summary>
+          {%- for item in news offset: page.news_shown %}
+            <div class="row">
+              <span>{{ item.date | date: '%b %Y' }}</span>{{ item.content }}
+            </div>
+          {%- endfor %}
+        </details>
+      {%- endif %}
+    </div>
+  </section>
+</div>
+
+<section class="band">
+  <div class="wrap stack">
+    <h2>Highlighted research</h2>
+    <article class="box lead">
+      <div class="movie" id="dike-movie" data-src="{{ '/assets/json/dike-e2.json' | relative_url }}">
+        <canvas
+          width="1300"
+          height="638"
+          role="img"
+          aria-label="Movie of a vertical slice below Grindavík, true to scale: the dike opening in color, earthquakes as dots"
+        ></canvas>
+        <div class="movie-controls">
+          <button type="button">Play</button>
+          <input type="range" min="0" max="121" step="1" value="0" aria-label="Time relative to the eruption">
+          <span data-when></span>
+        </div>
+        <div class="movie-key">
+          <span>Dike opening 0<i class="bar" aria-hidden="true"></i>1.8 m or more</span>
+          <span>
+            <svg aria-hidden="true" width="30" height="12" viewBox="0 0 30 12">
+              <g stroke="#16202b"><circle cx="6" cy="6" r="4.5" fill="#3b528b"></circle><circle cx="15" cy="6" r="4.5" fill="#21918c"></circle><circle cx="24" cy="6" r="4.5" fill="#fde725"></circle></g>
+            </svg>
+            Earthquakes, past hour</span
+          >
+          <span>
+            <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12">
+              <circle cx="6" cy="6" r="4.5" fill="#c8ccd0" stroke="#8d959d"></circle>
+            </svg>
+            Earlier</span
+          >
+        </div>
+      </div>
+      <div class="lead-text">
+        <p class="venue">{{ h.lead.venue }}</p>
+        <h3>
+          <a href="{{ h.lead.url }}">{{ h.lead.title }}</a>
+        </h3>
+        <p>{{ h.lead.text }}</p>
+        <p class="note">{{ h.lead.note }}</p>
+        {% include paper_box_links.liquid paper=h.lead %}
+      </div>
+    </article>
+    <div class="three">
+      {%- for paper in h.highlights %}
+        <article class="box">
+          <div class="fig">
+            {%- if paper.labels %}
+              <div class="fig-labels">
+                {% for label in paper.labels -%}
+                  <span>{{ label }}</span>
+                {%- endfor %}
+              </div>
+            {%- endif %}
+            <img src="{{ paper.image | prepend: figures | relative_url }}" alt="{{ paper.alt }}">
+          </div>
+          <div class="box-text">
+            <p class="venue">{{ paper.venue }}</p>
+            <h3>
+              <a href="{{ paper.url }}">{{ paper.title }}</a>
+            </h3>
+            <p>{{ paper.text }}</p>
+            {% include paper_box_links.liquid paper=paper %}
+          </div>
+        </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="wrap stack more">
+  <h2>More research</h2>
+  <div class="four">
+    {%- for paper in h.more %}
+      <article class="box">
+        <div class="fig">
+          <img src="{{ paper.image | prepend: figures | relative_url }}" alt="{{ paper.alt }}" loading="lazy">
+        </div>
+        <div class="box-text">
+          <p class="venue">{{ paper.venue }}</p>
+          <h3>
+            <a href="{{ paper.url }}">{{ paper.title }}</a>
+          </h3>
+          {% include paper_box_links.liquid paper=paper %}
+        </div>
+      </article>
+    {%- endfor %}
+  </div>
+  <p><a class="button" href="{{ '/publications/' | relative_url }}">All research and publications</a></p>
+</section>
+
+<div class="divided">
+  <div class="wrap pair">
+    <section id="software">
+      <h2>Software</h2>
+      <div class="rows">
+        {%- for item in h.software %}
+          <div class="row tight named">
+            <a href="{{ item.url }}">{{ item.name }}</a><span>{{ item.text }}</span>
+          </div>
+        {%- endfor %}
+      </div>
+    </section>
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <div class="rows">
+        {%- for item in h.teaching limit: page.teaching_shown %}
+          <div class="row tight">
+            <span>{{ item.term }}</span><span>{{ item.course }}</span>
+          </div>
+        {%- endfor %}
+        {%- if h.teaching.size > page.teaching_shown %}
+          <details class="tight">
+            <summary>Earlier teaching</summary>
+            {%- for item in h.teaching offset: page.teaching_shown %}
+              <div class="row tight">
+                <span>{{ item.term }}</span><span>{{ item.course }}</span>
+              </div>
+            {%- endfor %}
+          </details>
+        {%- endif %}
+      </div>
+    </section>
+  </div>
+</div>

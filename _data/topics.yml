@@ -1,0 +1,8 @@
+# Groups on the publications page, in order. A paper joins a group through `topic = {id}` in papers.bib;
+# a paper without a topic is not listed. In each group, papers with `selected = {true}` come first; otherwise the order is that of papers.bib.
+- { id: volcanoes, name: Volcanoes }
+- { id: earthquakes, name: Earthquakes }
+- { id: sensing, name: Fiber-optic sensing }
+- { id: fractures, name: "Fractures, geothermal energy and carbon storage" }
+- { id: other, name: Other work }
+- { id: patents, name: Patents }

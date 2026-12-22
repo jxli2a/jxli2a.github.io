@@ -1,0 +1,35 @@
+# Extra links for each paper: press, patents, data. The key is the BibTeX key in _bibliography/papers.bib.
+# Shown under the paper on the publications page and in its box on the home page.
+li_minute-scale_2025:
+  - { name: UH News, url: "https://uh.edu/nsm/news-events/stories/2025/0422-tracking-volcanoes.php" }
+  - { name: Caltech News, url: "https://www.caltech.edu/about/news/fiber-sensing-technology-can-provide-early-warning-for-volcanic-eruptions" }
+  - { name: UN news, url: "https://www.preventionweb.net/news/fiber-sensing-technology-can-provide-early-warning-volcanic-eruptions" }
+  - { name: More press, url: "https://science.altmetric.com/details/176420491/news" }
+  - { name: Live stream, url: "https://www.youtube.com/watch?v=LFQf6VN7sto" }
+  - { name: Patent application, url: "https://patents.google.com/patent/US20260202574A1/en" }
+li_break_2023:
+  - { name: Caltech News, url: "https://www.caltech.edu/about/news/fiber-optic-cables-detect-and-characterize-earthquakes" }
+  - {
+      name: Star-News,
+      url: "https://www.pasadenastarnews.com/2023/08/02/caltech-researchers-say-fiber-optic-cables-can-detect-measure-earthquakes/",
+      home: false,
+    }
+  - { name: Research briefing, url: "https://www.nature.com/articles/d41586-023-02019-4", home: false }
+  - { name: More press, url: "https://nature.altmetric.com/details/152273321/news" }
+li_earthquake_2023:
+  - { name: Patent application, url: "https://www.freepatentsonline.com/y2025/0020822.html" }
+li_deep_2018:
+  - { name: "News & Views", url: "https://www.nature.com/articles/s41561-018-0197-2", home: false }
+  - { name: UH News, url: "https://uh.edu/news-events/stories/2018/july-2018/0730earthquake.php" }
+  - { name: More press, url: "https://nature.altmetric.com/details/45774698/news" }
+biondi_upper-crust_2023:
+  - { name: Caltech News, url: "https://www.caltech.edu/about/news/california-supervolcano-is-cooling-off-but-may-still-cause-quakes" }
+  - {
+      name: LA Times,
+      url: "https://www.latimes.com/california/story/2023-10-23/what-do-more-quakes-at-a-california-volcano-mean-scientists-think-they-know",
+    }
+  - { name: More press, url: "https://scienceadvances.altmetric.com/details/155497255/news" }
+li_generation_2019:
+  - { name: Preprint, url: "https://arxiv.org/pdf/1808.09380" }
+liu_urban_2025:
+  - { name: Preprint, url: "https://engrxiv.org/preprint/download/4700/8120/6713" }

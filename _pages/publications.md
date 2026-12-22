@@ -1,24 +1,20 @@
 ---
-layout: page
+layout: publications
 permalink: /publications/
-title: Publications
-# description: publications by categories in reversed chronological order.
+title: Research and publications
+description: Papers and patents by Jiaxuan Li on volcanoes, earthquakes, fiber-optic sensing and energy, grouped by topic.
 nav: true
 nav_order: 2
 ---
 
----
+{% for topic in site.data.topics %}
 
-[Google Scholar](https://scholar.google.com/citations?hl=en&user=y_rzEF8AAAAJ&view_op=list_works&sortby=pubdate) | [ORCID: 0000-0002-3766-0876](https://orcid.org/0000-0002-3766-0876)
-
-<!-- _pages/publications.md -->
-
-<!-- Bibsearch Feature -->
-
-{% include bib_search.liquid %}
-
-<div class="publications">
-
-{% bibliography %}
-
+<section class="group" id="{{ topic.id }}">
+<h2>{{ topic.name }}</h2>
+<div class="group-items">
+{% assign wanted = topic.id %}
+{% bibliography --group_by none --template paper --query @*[topic={{wanted}} && selected=true] %}
+{% bibliography --group_by none --template paper --query @*[topic={{wanted}} && selected!=true] %}
 </div>
+</section>
+{% endfor %}

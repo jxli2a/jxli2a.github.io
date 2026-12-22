@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: prose
 title: News
 permalink: /news/
 ---
